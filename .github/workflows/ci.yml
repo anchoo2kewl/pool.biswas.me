@@ -205,13 +205,13 @@ jobs:
           #       because a provider's cheapest text model and its vision model
           #       are rarely the same one.
           AI_1_PROVIDER=deepseek
-          AI_1_MODEL=deepseek-v4-flash
+          AI_1_MODEL=deepseek-flash
           AI_1_API_KEY=${DEEPSEEK_API_KEY}
           AI_2_PROVIDER=nvidia
           AI_2_MODEL=meta/llama-3.2-90b-vision-instruct
           AI_2_API_KEY=${NVIDIA_API_KEY}
           AIV_1_PROVIDER=deepseek
-          AIV_1_MODEL=deepseek-v4-flash-vision-exp
+          AIV_1_MODEL=deepseek-flash
           AIV_1_API_KEY=${DEEPSEEK_API_KEY}
           AIV_2_PROVIDER=nvidia
           AIV_2_MODEL=meta/llama-3.2-90b-vision-instruct

@@ -70,7 +70,7 @@ type providerChoice struct {
 func knownProviders() []providerChoice {
 	return []providerChoice{
 		{Name: "deepseek", Label: "DeepSeek", BaseURL: goai.BaseURLFor("deepseek"),
-			Suggested: "deepseek-v4-flash", Vision: true,
+			Suggested: "deepseek-flash", Vision: true,
 			SignUp: "https://platform.deepseek.com"},
 		{Name: "nvidia", Label: "NVIDIA NIM", BaseURL: goai.BaseURLFor("nvidia"),
 			Suggested: "meta/llama-3.2-90b-vision-instruct", Vision: true, Free: true,
