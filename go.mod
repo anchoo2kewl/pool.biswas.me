@@ -3,7 +3,7 @@ module github.com/biswas-dev/pool
 go 1.26.5
 
 require (
-	github.com/anchoo2kewl/go-ai v0.4.0
+	github.com/anchoo2kewl/go-ai v0.2.0
 	github.com/anchoo2kewl/go-api v0.2.0
 	github.com/anchoo2kewl/go-login v0.4.0
 	github.com/anchoo2kewl/go-photo v0.1.1
