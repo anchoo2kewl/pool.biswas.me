@@ -38,7 +38,7 @@ RUN mkdir -p /staging/data && chown -R 65532:65532 /staging/data
 # distroless/cc rather than /base: turso-go dlopens a Rust shared object that
 # links libgcc_s, which /base does not ship. Alpine is out entirely — turso
 # publishes only a static archive for musl, which purego cannot dlopen.
-FROM gcr.io/distroless/cc-debian12:nonroot
+FROM gcr.io/distroless/cc-debian13:nonroot
 
 COPY --from=build /out/pool /usr/local/bin/pool
 COPY --from=build --chown=65532:65532 /staging/data /data
